@@ -120,7 +120,7 @@ Sometimes a decision depends on **more than one** condition. Logical operators c
 | Operator | Meaning | Example | True when... |
 |---|---|---|---|
 | `&&` | AND | `age >= 13 && age <= 19` | **both** sides are true |
-| `\|\|` | OR | `day == "Sat" \|\| day == "Sun"` | **at least one** side is true |
+| `||` | OR | `day == "Sat" || day == "Sun"` | **at least one** side is true |
 | `!` | NOT | `!isRaining` | flips `true` to `false` (or vice versa) |
 
 ```java
